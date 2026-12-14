@@ -31,6 +31,7 @@ python3 -m http.server 8000
 .
 ├── assets/
 │   ├── favicon.svg
+│   ├── Jyothi.jpg
 │   ├── Jyothi.png
 │   └── Jyothi_SJ_CV.pdf
 ├── scripts/build.js

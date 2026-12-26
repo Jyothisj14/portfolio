@@ -15,6 +15,9 @@ function translatePortfolioText(value, language = currentLanguage) {
 
 function applyPortfolioLanguage(language) {
   currentLanguage = language === 'de' ? 'de' : 'en';
+  document.querySelectorAll('[data-resume-en][data-resume-de]').forEach(link => {
+    link.href = link.getAttribute(`data-resume-${currentLanguage}`);
+  });
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
     acceptNode: node => node.parentElement?.closest('script, style')
       ? NodeFilter.FILTER_REJECT
@@ -253,8 +256,8 @@ function initPortfolioAssistant() {
     }
 
     if (/available|working student|werkstudent|hours|hire|relocat|verfügbar|umzug|stunden|einstellen/.test(text)) {
-      if (german) return 'Jyothi ist ab sofort für eine Werkstudentinnenstelle in Cloud, DevOps, KI oder Softwareentwicklung bis zu 20 Stunden pro Woche verfügbar und umzugsbereit.';
-      return 'Jyothi is immediately available for a working student role in Cloud, DevOps, AI, or Software Engineering, up to 20 hours per week, and open to relocation.';
+      if (german) return 'Jyothi ist ab sofort für eine Werkstudentinnenstelle in Cloud, DevOps, KI oder Softwareentwicklung verfügbar und umzugsbereit.';
+      return 'Jyothi is immediately available for a working student role in Cloud, DevOps, AI, or Software Engineering, and open to relocation.';
     }
 
     if (/workshop|ambassador|beta|award|achievement|botschafter|auszeichnung|erfolg/.test(text)) {

@@ -5,13 +5,14 @@
     "title": "AI Platform & DevOps Engineer",
     "location": "Chemnitz, Germany",
     "metaDescription": "Jyothi Siddalingappa Jayanna is an AI Platform and DevOps Engineer in Chemnitz with 3+ years of experience building backend services, cloud platforms, and LLM-driven AI workflows.",
-    "status": "Available immediately · Up to 20 hrs/week · Open to relocation",
+    "status": "Available immediately · Open to relocation",
     "eyebrow": "AI Platform & DevOps Engineer · Chemnitz, Germany",
     "heroHeadline": "Jyothi Siddalingappa Jayanna",
     "heroRole": "Building AI-powered platforms, cloud infrastructure, and backend services.",
     "heroSub": "M.Sc. Web Engineering student at TU Chemnitz with <strong>3+ years of experience</strong> at A.P. Moller–Maersk. I build backend services and cloud platforms, and develop <strong>LLM-driven AI workflows with LangChain, Ollama, and RAG</strong>. Internal platform tooling I contributed to is used by <strong>8,000+ engineers</strong>. I’m open to relocation.",
     "photo": "assets/Jyothi.png",
-    "resume": "assets/Jyothi_SJ_CV.pdf",
+    "resume": "assets/Jyothi_SJ_English.pdf",
+    "resumeGerman": "assets/Jyothi_SJ_German.pdf",
     "email": "jyothisjayanna@gmail.com",
     "phone": "+49 15511554589",
     "phoneRaw": "+4915511554589",
@@ -23,7 +24,7 @@
     "eyebrow": "About me",
     "paragraphs": [
       "I’m an AI Platform and DevOps engineer with more than three years of professional experience building backend workflows and developer tooling at A.P. Moller–Maersk. My work spans Java and Spring Boot services, Temporal workflows, Kubernetes on Azure, CI/CD automation, and LLM-driven AI workflows using LangChain, Ollama, and RAG.",
-      "I’m currently pursuing an M.Sc. in Web Engineering at TU Chemnitz and seeking a working student role in Cloud, DevOps, AI, or Software Engineering. I’m available immediately for up to 20 hours per week and open to relocation."
+      "I’m currently pursuing an M.Sc. in Web Engineering at TU Chemnitz and seeking a working student role in Cloud, DevOps, AI, or Software Engineering. I’m available immediately and open to relocation."
     ],
     "stats": [
       {
@@ -323,6 +324,6 @@
   "contact": {
     "eyebrow": "Contact",
     "title": "Let’s build AI-powered platforms and dependable systems together.",
-    "subtitle": "I’m immediately available for a working student role in Cloud, DevOps, AI, or Software Engineering, up to 20 hours per week, and open to relocation."
+    "subtitle": "I’m immediately available for a working student role in Cloud, DevOps, AI, or Software Engineering, and open to relocation."
   }
 }

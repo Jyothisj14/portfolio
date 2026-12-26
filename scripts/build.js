@@ -77,7 +77,7 @@ function renderHero(data) {
     <div class="hero-cta reveal in">
       <a href="#experience" class="btn btn-primary">View my work</a>
       ${p.resume ? `
-        <a href="${p.resume}" class="btn btn-ghost" download target="_blank" rel="noopener">
+        <a href="${p.resume}" data-resume-en="${p.resume}" data-resume-de="${p.resumeGerman || p.resume}" class="btn btn-ghost" download target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           <span>Resume</span>
         </a>
@@ -374,7 +374,7 @@ function renderContact(data) {
     <p class="reveal">${c.subtitle}</p>
     <div class="contact-links reveal">
       ${p.email ? `<a class="btn btn-primary" href="mailto:${p.email}">${p.email}</a>` : ''}
-      ${p.resume ? `<a class="btn btn-ghost" href="${p.resume}" download target="_blank" rel="noopener">Resume PDF</a>` : ''}
+      ${p.resume ? `<a class="btn btn-ghost" href="${p.resume}" data-resume-en="${p.resume}" data-resume-de="${p.resumeGerman || p.resume}" download target="_blank" rel="noopener">Resume PDF</a>` : ''}
       ${p.phone ? `<a class="btn btn-ghost" href="tel:${p.phoneRaw || p.phone}">${p.phone}</a>` : ''}
       ${p.linkedin ? `<a class="btn btn-ghost" href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a>` : ''}
       ${p.github ? `<a class="btn btn-ghost" href="${p.github}" target="_blank" rel="noopener">GitHub</a>` : ''}

@@ -1,6 +1,6 @@
 # Jyothi Siddalingappa Jayanna — AI Platform and DevOps Engineer
 
-> M.Sc. Web Engineering student at TU Chemnitz with 3+ years of professional experience as an AI Platform and DevOps Engineer at A.P. Moller–Maersk. Skilled in Java and Spring Boot backend engineering, Kubernetes on Azure, CI/CD automation, and LLM-driven AI workflows using LangChain, Ollama, and RAG. Internal platform tooling she contributed to is used by 8,000+ engineers. Available immediately for a working student role in Cloud, DevOps, AI, or Software Engineering, up to 20 hours per week, and open to relocation.
+> M.Sc. Web Engineering student at TU Chemnitz with 3+ years of professional experience as an AI Platform and DevOps Engineer at A.P. Moller–Maersk. Skilled in Java and Spring Boot backend engineering, Kubernetes on Azure, CI/CD automation, and LLM-driven AI workflows using LangChain, Ollama, and RAG. Internal platform tooling she contributed to is used by 8,000+ engineers. Available immediately for a working student role in Cloud, DevOps, AI, or Software Engineering, and open to relocation.
 
 ## Summary & Contact
 - **Name**: Jyothi Siddalingappa Jayanna

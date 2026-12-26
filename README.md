@@ -33,7 +33,8 @@ python3 -m http.server 8000
 │   ├── favicon.svg
 │   ├── Jyothi.jpg
 │   ├── Jyothi.png
-│   └── Jyothi_SJ_CV.pdf
+│   ├── Jyothi_SJ_English.pdf
+│   └── Jyothi_SJ_German.pdf
 ├── scripts/build.js
 ├── src/
 │   ├── css/styles.css
